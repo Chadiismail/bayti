@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'widgets/delivery_header.dart';
+
 void main() {
   runApp(const BaytiApp());
 }
@@ -27,7 +29,12 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const Scaffold(
-      body: SafeArea(child: Center(child: Text('Bayti home'))),
+      body: SafeArea(
+        child: Padding(
+          padding: EdgeInsets.all(16),
+          child: Column(children: [DeliveryHeader()]),
+        ),
+      ),
     );
   }
 }
