@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
 
-import 'widgets/video_card.dart';
-import 'data/sample_data.dart';
-import 'widgets/trust_badges.dart';
 import 'widgets/delivery_header.dart';
+import 'widgets/trust_badges.dart';
+import 'widgets/video_card.dart';
 import 'widgets/category_grid.dart';
+import 'widgets/bottom_nav.dart';
+import 'data/sample_data.dart';
 
 void main() {
   runApp(const BaytiApp());
@@ -33,8 +34,9 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      bottomNavigationBar: const BottomNav(),
       body: SafeArea(
-        // ListView = a Column that can scroll (the page is getting long)
+        // ListView = a Column that can scroll
         child: ListView(
           padding: const EdgeInsets.all(16),
           children: [
@@ -62,7 +64,7 @@ class HomePage extends StatelessWidget {
               ),
             ),
 
-            // Shop by category section  <-- NEW
+            // Shop by category section
             const SizedBox(height: 24),
             _sectionTitle('Shop by category'),
             const SizedBox(height: 12),
