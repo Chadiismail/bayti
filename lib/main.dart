@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'widgets/trust_badges.dart';
 import 'widgets/delivery_header.dart';
 
 void main() {
@@ -32,7 +33,9 @@ class HomePage extends StatelessWidget {
       body: SafeArea(
         child: Padding(
           padding: EdgeInsets.all(16),
-          child: Column(children: [DeliveryHeader()]),
+          child: Column(
+            children: [DeliveryHeader(), SizedBox(height: 16), TrustBadges()],
+          ),
         ),
       ),
     );
