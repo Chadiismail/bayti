@@ -11,9 +11,9 @@ class DeliveryHeader extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       // Pushes the two children to opposite ends of the row
+      // spaceBetween : first child sits at the far left and the last at the far right.
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        // LEFT: delivery location (two lines, aligned left)
         Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [

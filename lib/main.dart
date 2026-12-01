@@ -17,7 +17,6 @@ class BaytiApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      debugShowCheckedModeBanner: false,
       title: 'Bayti',
       theme: ThemeData(
         colorSchemeSeed: const Color(0xFF1E5E4A),
@@ -41,8 +40,6 @@ class HomePage extends StatelessWidget {
           padding: const EdgeInsets.all(16),
           children: [
             const DeliveryHeader(),
-            const SizedBox(height: 16),
-            const TrustBadges(),
             const SizedBox(height: 24),
 
             // Watch & shop section

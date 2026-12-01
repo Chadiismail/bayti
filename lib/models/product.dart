@@ -7,10 +7,13 @@ class Product {
   final double height;
   final double depth;
   final double price;
+
+  // card details
   final String duration;
   final Color color;
   final IconData icon;
 
+  // constructor
   const Product({
     required this.name,
     required this.category,
