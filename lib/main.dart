@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 import 'widgets/delivery_header.dart';
-import 'widgets/trust_badges.dart';
 import 'widgets/video_card.dart';
 import 'widgets/category_grid.dart';
 import 'widgets/bottom_nav.dart';

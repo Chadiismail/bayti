@@ -6,7 +6,6 @@ class VideoCard extends StatelessWidget {
   final Product product;
   const VideoCard({super.key, required this.product});
 
-  static const Color green = Color(0xFF1E5E4A);
   static const Color yellow = Color(0xFFF2C14E);
 
   // 40.0 -> "40", but 8.6 stays "8.6"
@@ -40,26 +39,15 @@ class VideoCard extends StatelessWidget {
                         color: Colors.white70,
                       ),
                     ),
+                    // Video length chip, pinned to the top-left corner
                     Positioned(
                       top: 8,
                       left: 8,
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          _chip(
-                            Icons.play_arrow,
-                            product.duration,
-                            Colors.black54,
-                            Colors.white,
-                          ),
-                          const SizedBox(height: 6),
-                          _chip(
-                            Icons.straighten,
-                            'Size verified',
-                            Colors.white,
-                            green,
-                          ),
-                        ],
+                      child: _chip(
+                        Icons.play_arrow,
+                        product.duration,
+                        Colors.black54,
+                        Colors.white,
                       ),
                     ),
                   ],
@@ -109,7 +97,7 @@ class VideoCard extends StatelessWidget {
     );
   }
 
-  // Small rounded label: icon + text (used for duration and "Size verified")
+  // Small rounded label: icon + text (used for the video length)
   Widget _chip(IconData icon, String label, Color bg, Color fg) {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
